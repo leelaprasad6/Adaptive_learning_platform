@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Trained models
+models/trained_models/**/*.zip
+models/trained_models/**/*.pkl
+models/trained_models/**/checkpoint_*
+
+# Real user data (IMPORTANT - keep private!)
+data/real_users/*.json
+!data/real_users/README.md
+
+# Evaluation results
+models/evaluation/plots/
+models/evaluation/*.csv
+models/evaluation/*.txt
+models/evaluation/*.json
+
+# Tensorboard
+logs/tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Keep folder structure
+!**/.gitkeep
